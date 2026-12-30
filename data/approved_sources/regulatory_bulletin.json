@@ -1,0 +1,23 @@
+{
+  "source_id": "src_regulatory_tracker",
+  "source_name": "Global AI Governance & Compliance Bulletin",
+  "source_url": "https://lextech.example/bulletins/ai-governance-2026-12",
+  "published_date": "2026-12-09",
+  "previous_digest_delta": "New EU AI Act transparency enforcement guidance published for enterprise GPAI deployers.",
+  "articles": [
+    {
+      "topic": "AI Governance & Regulation",
+      "claim": "EU AI Office issued updated audit documentation templates requiring provenance logs for automated market-facing reports.",
+      "date": "2026-12-09",
+      "uncertainty": "National enforcement timelines still vary by member state through Q1 2027.",
+      "change_from_prior": "New template release; previously only draft guidance existed"
+    },
+    {
+      "topic": "AI Governance & Regulation",
+      "claim": "47% of surveyed legal teams cite unverified AI citations as their primary barrier to approving internal research tools.",
+      "date": "2026-12-09",
+      "uncertainty": "Survey conducted among 95 EU and UK corporate counsel.",
+      "change_from_prior": "First time citation provenance ranked #1 ahead of data privacy"
+    }
+  ]
+}

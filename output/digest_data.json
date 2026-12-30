@@ -1,0 +1,148 @@
+{
+  "title": "Weekly Strategy & Market Research Digest",
+  "run_date": "2026-12-10",
+  "status": "PENDING_REVIEW",
+  "freshness_window_days": 14,
+  "reviewers": [
+    "strategy-lead@company.internal",
+    "research-qa@company.internal"
+  ],
+  "approved_source_count": 3,
+  "rejected_source_count": 1,
+  "rejected_sources": [
+    {
+      "id": "src_unverified_blog",
+      "name": "Anonymous Tech Rumor Blog",
+      "reason": "Not on approved allowlist (approved=false)"
+    }
+  ],
+  "total_claims": 6,
+  "fresh_claims": 6,
+  "stale_claims": 0,
+  "topics": [
+    {
+      "topic": "Enterprise AI Adoption",
+      "evidence": [
+        {
+          "topic": "Enterprise AI Adoption",
+          "claim": "68% of surveyed Fortune 1000 firms report running at least one generative AI pilot in Q4 2026.",
+          "date": "2026-12-06",
+          "source_id": "src_enterprise_ai_q4",
+          "source_name": "Enterprise AI Adoption Pulse (Q4 2026)",
+          "source_url": "https://research.meridian.example/reports/enterprise-ai-q4-2026",
+          "publisher": "Meridian Research Group",
+          "tier": "Tier 1 - Licensed Analyst",
+          "uncertainty": "Self-reported survey (n=240); 'pilot' definition varies across respondents.",
+          "change_from_prior": "+8% vs Q3 2026 baseline",
+          "conflicts_with": null,
+          "is_fresh": true,
+          "age_days": 4
+        },
+        {
+          "topic": "Enterprise AI Adoption",
+          "claim": "Average enterprise AI software spend increased 22% year-over-year, concentrated in retrieval-augmented generation (RAG) and workflow automation.",
+          "date": "2026-12-06",
+          "source_id": "src_enterprise_ai_q4",
+          "source_name": "Enterprise AI Adoption Pulse (Q4 2026)",
+          "source_url": "https://research.meridian.example/reports/enterprise-ai-q4-2026",
+          "publisher": "Meridian Research Group",
+          "tier": "Tier 1 - Licensed Analyst",
+          "uncertainty": "Excludes internal engineering labor costs; hardware spend tracked separately.",
+          "change_from_prior": "Up from 17% YoY growth in Q3",
+          "conflicts_with": null,
+          "is_fresh": true,
+          "age_days": 4
+        },
+        {
+          "topic": "Enterprise AI Adoption",
+          "claim": "Only 34% of surveyed enterprises have moved generative AI workloads into full production with measurable ROI.",
+          "date": "2026-12-08",
+          "source_id": "src_cloud_finops_brief",
+          "source_name": "Cloud & GPU Infrastructure Cost Benchmark",
+          "source_url": "https://strata.example/benchmarks/gpu-finops-dec-2026",
+          "publisher": "Strata Cloud Economics",
+          "tier": "Tier 1 - Licensed Analyst",
+          "uncertainty": "Sample skewed toward regulated financial and healthcare enterprises (n=150).",
+          "change_from_prior": "Confirms slower production rollout despite high pilot counts",
+          "conflicts_with": "68% pilot adoption figure if pilot activity is conflated with production ROI",
+          "is_fresh": true,
+          "age_days": 2
+        }
+      ],
+      "conflicts": [
+        {
+          "source_name": "Cloud & GPU Infrastructure Cost Benchmark",
+          "date": "2026-12-08",
+          "conflict_note": "68% pilot adoption figure if pilot activity is conflated with production ROI"
+        }
+      ],
+      "analysis": [
+        "[ANALYSIS] Headline pilot adoption (68%) overstates production maturity (34% ROI). Strategy teams should separate experimental pilots from production-grade deployments when sizing near-term enterprise software demand.",
+        "[ANALYSIS] Recommendation: Anchor 2027 revenue forecasts to the 34% production-ROI cohort rather than pilot counts, and track RAG/workflow spend growth (+22% YoY) as the leading indicator."
+      ]
+    },
+    {
+      "topic": "Cloud & Compute Economics",
+      "evidence": [
+        {
+          "topic": "Cloud & Compute Economics",
+          "claim": "On-demand inference compute unit costs declined 11% in November-December 2026 due to quantized smaller models and multi-cloud competition.",
+          "date": "2026-12-08",
+          "source_id": "src_cloud_finops_brief",
+          "source_name": "Cloud & GPU Infrastructure Cost Benchmark",
+          "source_url": "https://strata.example/benchmarks/gpu-finops-dec-2026",
+          "publisher": "Strata Cloud Economics",
+          "tier": "Tier 1 - Licensed Analyst",
+          "uncertainty": "Spot capacity availability fluctuates regionally during peak US business hours.",
+          "change_from_prior": "Accelerated decline compared to -4% in October 2026",
+          "conflicts_with": null,
+          "is_fresh": true,
+          "age_days": 2
+        }
+      ],
+      "conflicts": [],
+      "analysis": [
+        "[ANALYSIS] Falling inference unit costs (-11% MoM) reduce gross-margin pressure for AI-enabled products, but regional spot capacity constraints mean latency-sensitive workloads still require reserved capacity."
+      ]
+    },
+    {
+      "topic": "AI Governance & Regulation",
+      "evidence": [
+        {
+          "topic": "AI Governance & Regulation",
+          "claim": "EU AI Office issued updated audit documentation templates requiring provenance logs for automated market-facing reports.",
+          "date": "2026-12-09",
+          "source_id": "src_regulatory_tracker",
+          "source_name": "Global AI Governance & Compliance Bulletin",
+          "source_url": "https://lextech.example/bulletins/ai-governance-2026-12",
+          "publisher": "LexTech Policy Institute",
+          "tier": "Tier 2 - Verified Policy Brief",
+          "uncertainty": "National enforcement timelines still vary by member state through Q1 2027.",
+          "change_from_prior": "New template release; previously only draft guidance existed",
+          "conflicts_with": null,
+          "is_fresh": true,
+          "age_days": 1
+        },
+        {
+          "topic": "AI Governance & Regulation",
+          "claim": "47% of surveyed legal teams cite unverified AI citations as their primary barrier to approving internal research tools.",
+          "date": "2026-12-09",
+          "source_id": "src_regulatory_tracker",
+          "source_name": "Global AI Governance & Compliance Bulletin",
+          "source_url": "https://lextech.example/bulletins/ai-governance-2026-12",
+          "publisher": "LexTech Policy Institute",
+          "tier": "Tier 2 - Verified Policy Brief",
+          "uncertainty": "Survey conducted among 95 EU and UK corporate counsel.",
+          "change_from_prior": "First time citation provenance ranked #1 ahead of data privacy",
+          "conflicts_with": null,
+          "is_fresh": true,
+          "age_days": 1
+        }
+      ],
+      "conflicts": [],
+      "analysis": [
+        "[ANALYSIS] Citation provenance is now the top legal adoption gate (47%). Maintaining audit-ready source links and [EVIDENCE]/[ANALYSIS] tags directly mitigates compliance friction under EU AI Office templates."
+      ]
+    }
+  ]
+}

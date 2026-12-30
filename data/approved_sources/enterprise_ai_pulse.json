@@ -1,0 +1,23 @@
+{
+  "source_id": "src_enterprise_ai_q4",
+  "source_name": "Enterprise AI Adoption Pulse (Q4 2026)",
+  "source_url": "https://research.meridian.example/reports/enterprise-ai-q4-2026",
+  "published_date": "2026-12-06",
+  "previous_digest_delta": "Enterprise pilot-to-production conversion rose 6 percentage points compared to Q3 2026.",
+  "articles": [
+    {
+      "topic": "Enterprise AI Adoption",
+      "claim": "68% of surveyed Fortune 1000 firms report running at least one generative AI pilot in Q4 2026.",
+      "date": "2026-12-06",
+      "uncertainty": "Self-reported survey (n=240); 'pilot' definition varies across respondents.",
+      "change_from_prior": "+8% vs Q3 2026 baseline"
+    },
+    {
+      "topic": "Enterprise AI Adoption",
+      "claim": "Average enterprise AI software spend increased 22% year-over-year, concentrated in retrieval-augmented generation (RAG) and workflow automation.",
+      "date": "2026-12-06",
+      "uncertainty": "Excludes internal engineering labor costs; hardware spend tracked separately.",
+      "change_from_prior": "Up from 17% YoY growth in Q3"
+    }
+  ]
+}

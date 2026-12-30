@@ -1,0 +1,24 @@
+{
+  "source_id": "src_cloud_finops_brief",
+  "source_name": "Cloud & GPU Infrastructure Cost Benchmark",
+  "source_url": "https://strata.example/benchmarks/gpu-finops-dec-2026",
+  "published_date": "2026-12-08",
+  "previous_digest_delta": "Spot inference GPU pricing dropped 11% month-over-month across major hyperscalers.",
+  "articles": [
+    {
+      "topic": "Enterprise AI Adoption",
+      "claim": "Only 34% of surveyed enterprises have moved generative AI workloads into full production with measurable ROI.",
+      "date": "2026-12-08",
+      "uncertainty": "Sample skewed toward regulated financial and healthcare enterprises (n=150).",
+      "change_from_prior": "Confirms slower production rollout despite high pilot counts",
+      "conflicts_with": "68% pilot adoption figure if pilot activity is conflated with production ROI"
+    },
+    {
+      "topic": "Cloud & Compute Economics",
+      "claim": "On-demand inference compute unit costs declined 11% in November-December 2026 due to quantized smaller models and multi-cloud competition.",
+      "date": "2026-12-08",
+      "uncertainty": "Spot capacity availability fluctuates regionally during peak US business hours.",
+      "change_from_prior": "Accelerated decline compared to -4% in October 2026"
+    }
+  ]
+}

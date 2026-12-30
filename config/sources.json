@@ -1,0 +1,47 @@
+{
+  "digest_title": "Weekly Strategy & Market Research Digest",
+  "freshness_window_days": 14,
+  "schedule_cron": "0 8 * * 1",
+  "reviewers": [
+    "strategy-lead@company.internal",
+    "research-qa@company.internal"
+  ],
+  "sources": [
+    {
+      "id": "src_enterprise_ai_q4",
+      "name": "Enterprise AI Adoption Pulse (Q4 2026)",
+      "publisher": "Meridian Research Group",
+      "url": "https://research.meridian.example/reports/enterprise-ai-q4-2026",
+      "approved": true,
+      "tier": "Tier 1 - Licensed Analyst",
+      "data_file": "data/approved_sources/enterprise_ai_pulse.json"
+    },
+    {
+      "id": "src_cloud_finops_brief",
+      "name": "Cloud & GPU Infrastructure Cost Benchmark",
+      "publisher": "Strata Cloud Economics",
+      "url": "https://strata.example/benchmarks/gpu-finops-dec-2026",
+      "approved": true,
+      "tier": "Tier 1 - Licensed Analyst",
+      "data_file": "data/approved_sources/cloud_finops_benchmark.json"
+    },
+    {
+      "id": "src_regulatory_tracker",
+      "name": "Global AI Governance & Compliance Bulletin",
+      "publisher": "LexTech Policy Institute",
+      "url": "https://lextech.example/bulletins/ai-governance-2026-12",
+      "approved": true,
+      "tier": "Tier 2 - Verified Policy Brief",
+      "data_file": "data/approved_sources/regulatory_bulletin.json"
+    },
+    {
+      "id": "src_unverified_blog",
+      "name": "Anonymous Tech Rumor Blog",
+      "publisher": "Unverified Aggregator",
+      "url": "https://rumors.example/ai-predictions",
+      "approved": false,
+      "tier": "Unapproved",
+      "data_file": "data/approved_sources/unverified_rumor.json"
+    }
+  ]
+}
